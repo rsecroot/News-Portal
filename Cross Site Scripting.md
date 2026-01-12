@@ -40,8 +40,8 @@ user.save()
 ```
 
 2. **Profile Picture Update - ADMIN_PROFILE_UPDATE Function:**
-File: views.py
-Lines: 126-147
+File: views.py, Lines: 126-147
+
 Function: ADMIN_PROFILE_UPDATE(request)
 
 ```@login_required(login_url = '/')
@@ -56,8 +56,7 @@ if profile_pic !=None and profile_pic != "":
 
 3. **Subadmin Profile Update - SUBADMIN_PROFILE_UPDATE Function:**
 
-File: adminviews.py
-Lines: 89-122
+File: adminviews.py, Lines: 89-122
 Function: SUBADMIN_PROFILE_UPDATE(request)
 ```
 @login_required(login_url='/')
